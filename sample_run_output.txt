@@ -1,0 +1,32 @@
+==================================================================
+MINI-COURIER PLANNER - DELIVERY PLAN
+==================================================================
+
+[1] Parcels sorted by deadline (then priority) - first 8 of 10:
+    P3(dest=7, w=4kg, pri=9, due=4h)
+    P8(dest=8, w=9kg, pri=10, due=5h)
+    P1(dest=3, w=5kg, pri=8, due=6h)
+    P5(dest=9, w=6kg, pri=7, due=8h)
+    P6(dest=4, w=7kg, pri=5, due=10h)
+    P2(dest=5, w=8kg, pri=6, due=12h)
+    P10(dest=5, w=3kg, pri=6, due=12h)
+    P7(dest=6, w=2kg, pri=4, due=18h)
+
+[2] Knapsack (capacity 25 kg): total priority = 37
+    Selected 5 parcels, total weight 23/25 kg:
+    P3(dest=7, w=4kg, pri=9, due=4h)
+    P8(dest=8, w=9kg, pri=10, due=5h)
+    P1(dest=3, w=5kg, pri=8, due=6h)
+    P10(dest=5, w=3kg, pri=6, due=12h)
+    P7(dest=6, w=2kg, pri=4, due=18h)
+
+[3] Delivery stops (customer nodes): [3, 5, 6, 7, 8]
+    Nearest-neighbour route : 0 -> 8 -> 7 -> 6 -> 5 -> 3 -> 0
+    Full road-level path    : 0 -> 8 -> 9 -> 7 -> 6 -> 5 -> 4 -> 3 -> 1 -> 2 -> 0
+    Total route length      : 29.0 km
+
+[4] Runtime of each step:
+    sort      :    0.0192 ms
+    knapsack  :    0.0516 ms
+    dijkstra  :    0.0692 ms
+    tsp       :    0.0142 ms
